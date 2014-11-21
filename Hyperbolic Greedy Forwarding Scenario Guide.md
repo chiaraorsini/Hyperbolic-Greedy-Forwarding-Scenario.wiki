@@ -64,7 +64,6 @@ consumerHelper.Install(nodes.Get(cons_id));
 /* step 7: install route */
 hg_install_route(hng, nodes, prod_id, "/1/prefix", ndnGlobalRoutingHelper);
 
-
 /* step 6: run simulation (for 10 seconds)*/
 ns3::Simulator::Stop(ns3::Seconds(10.0));
 ns3::Simulator::Run();
